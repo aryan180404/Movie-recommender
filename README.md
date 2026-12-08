@@ -7,7 +7,7 @@ genres, keywords, cast and director that caused the match.
 The whole site is static HTML, CSS and JavaScript, so it runs on GitHub Pages
 with no server and no API keys.
 
-**Live demo:** `https://<your-username>.github.io/<your-repo>/`
+**Live demo:** [https://aryan180404.github.io/Movie-recommender](https://aryan180404.github.io/Movie-recommender)
 
 ## The notebook and the CSVs
 
@@ -70,8 +70,8 @@ The page fetches JSON, which browsers block on `file://` URLs. Open it through a
 local server instead of double-clicking `index.html`:
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/aryan180404/Movie-recommender.git
+cd Movie-recommender
 python -m http.server 8000
 ```
 
