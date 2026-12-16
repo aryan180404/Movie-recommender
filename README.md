@@ -1,5 +1,7 @@
 # Watch Next
 
+> **Prototype.** This is a student prototype by Aryan Agarwal (College of Engineering Pune, COEP), built to demonstrate capability. It is not a production system. Data: [TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata) on Kaggle.
+
 A content-based movie recommender over the TMDB 5000 dataset. Pick a film you
 already like and it returns the most similar films, along with the shared
 genres, keywords, cast and director that caused the match.
